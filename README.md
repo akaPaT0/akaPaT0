@@ -1,8 +1,12 @@
 # Patrick Zakaria
 
-I own **Creative Dimensions**, a 3D printing studio in Batroun, Lebanon. I design, print and hand-paint custom pieces, run the online store and handle orders from the first message to courier pickup.
+I own **Creative Dimensions**, a 3D printing studio in Batroun, Lebanon, and co-own **Meta Pylon**, where I build web applications for small businesses.
 
-Running the studio shapes the software I build. A figurine can be ready to ship while the balance is still due, so I built an order tracker that keeps production and payments separate. I also co-own **Meta Pylon**, where I build web applications for small businesses.
+## Two systems I use
+
+**[Athena](https://patrick.solo-folio.com/?project=athena)** is my personal AI assistant. I built a mobile app, voice modes and plugins that let me work with tools on my computers while I’m away from my desk. I’ve also experimented with local models for coding, speech and image generation using tools including Ollama and Claw Code.
+
+**[Creative Dimensions](https://patrick.solo-folio.com/?project=creative-dimensions)** runs on a separate set of tools. I built an order tracker and gave a studio agent access to specific tasks such as logging expenses, checking deliveries and updating order records. I oversee the business and design, print, paint and pack the pieces myself.
 
 [Portfolio](https://patrick.solo-folio.com/) · [Live projects](https://patrick.solo-folio.com/?page=work) · [LinkedIn](https://www.linkedin.com/in/patrick-zakaria-4422582ba/)
 
@@ -19,6 +23,9 @@ Running the studio shapes the software I build. A figurine can be ready to ship 
 
 ## Tools I use
 
-**Web** · TypeScript, React, Next.js, Supabase, Three.js  
-**Hosting** · Vercel, Cloudflare, Ubuntu  
-**Video** · DaVinci Resolve, CapCut
+- **Applications** · Git, TypeScript, React, Next.js, Three.js, Supabase, PostgreSQL and OAuth
+- **AI and integration** · APIs, command-line tools, MCP, Google AI Studio, Gemini, Claude and Codex
+- **Hosting** · Vercel, Netlify, Cloudflare, Ubuntu and Netcup VPS
+- **Design and production** · Blender, Fusion 360, Photoshop, LightBurn and DaVinci Resolve
+
+[More on my tools and experience](https://patrick.solo-folio.com/?page=about)
